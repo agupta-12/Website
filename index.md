@@ -32,7 +32,7 @@ I received my PhD from Boston University in 2026.
 
 ### Publications
 
-**Utility Maximization Under Endogenous Uncertainty** <a href = "Files/Endogenous Uncertainty.pdf" target = "_blank" rel = "noopener noreferrer"> [PDF] </a>
+**Utility Maximization Under Endogenous Uncertainty** <a href = "https://doi.org/10.1016/j.econlet.2026.113373" target = "_blank" rel = "noopener noreferrer"> [PDF] </a>
 
 _Economics Letters_ (Forthcoming)
 
@@ -42,15 +42,17 @@ This paper studies decision problems where the decision maker's choice of action
 
 ### Working Papers
 
-**A Theory of Efficient Price Cycles Under Imperfect Monitoring** <a href = "Files/Price Cycles.pdf" target = "_blank" rel = "noopener noreferrer"> [PDF] </a>
+**Opt In? Opt Out?** (with [Alex Chan](https://www.alexchan.net/) and Yetong Xu) <a href = "Files/Opt In Opt Out.pdf" target = "_blank" rel = "noopener noreferrer"> [PDF] </a> <a href = "https://www.nber.org/papers/w35169" target = "_blank" rel = "noopener noreferrer"> [NBER] </a>
 
-This paper studies collusion between firms that face behavioural and organizational constraints. I introduce a novel solution concept - pathwise ex post equilibrium (PXE) - for repeated games with imperfect public monitoring. In equilibrium, prescribed actions are required to be optimal for any on-path realization of the signals. The resulting equilibria are ex post incentive compatible, have no punishment on the path of play, and are robust to different choice rules such as regret minimization and worst-case payoff maximization. In a game with price setting firms and elastic demand, PXE allows price increases only when margins are sufficiently close to zero. As a result, the _rockets and feathers_ price cycles documented in retail gasoline markets are efficient within the set of PXE outcomes. Intuitively, they serve as an implicit transfer mechanism, allowing the firms to redistribute profits without explicit cash payments. Price cycles may therefore reflect a deliberate collusive outcome rather than random shocks or coordination failures.
+_Review of Economic Studies_, Reject and Resubmit
+
+Cadaveric organ shortages leave thousands without life-saving transplants each year. Countries differ in using opt-in (informed consent) or opt-out (presumed consent) systems for donor registration. Using newly assembled cross-country panel data and an event-study design, this paper shows that presumed-consent laws are associated with increased organ donation only when strictly enforced and family veto power is limited; weak opt-out regimes show negligible or even negative changes. A theoretical signaling model provides a plausible mechanism that determines when opt-in or opt-out yields more donations, emphasizing the roles of donation propensity, signaling costs, and the family’s ability to overturn defaults. A large laboratory experiment further tests this mechanism, showing that opt-in generally produces equal or higher donation rates unless signaling is costly and family veto power is minimal. The results underscore that defaults alone rarely increase donations unless paired with strong institutional enforcement.
 
 <br>
 
-**Opt In? Opt Out?** (with [Alex Chan](https://www.alexchan.net/) and Yetong Xu) <a href = "Files/Opt In Opt Out.pdf" target = "_blank" rel = "noopener noreferrer"> [PDF] </a> <a href = "https://www.nber.org/papers/w35169" target = "_blank" rel = "noopener noreferrer"> [NBER] </a>
+**A Theory of Efficient Price Cycles Under Imperfect Monitoring** <a href = "Files/Price Cycles.pdf" target = "_blank" rel = "noopener noreferrer"> [PDF] </a>
 
-Cadaveric organ shortages leave thousands without life-saving transplants each year. Countries differ in using opt-in (informed consent) or opt-out (presumed consent) systems for donor registration. Using newly assembled cross-country panel data and an event-study design, this paper shows that presumed-consent laws are associated with increased organ donation only when strictly enforced and family veto power is limited; weak opt-out regimes show negligible or even negative changes. A theoretical signaling model provides a plausible mechanism that determines when opt-in or opt-out yields more donations, emphasizing the roles of donation propensity, signaling costs, and the family’s ability to overturn defaults. A large laboratory experiment further tests this mechanism, showing that opt-in generally produces equal or higher donation rates unless signaling is costly and family veto power is minimal. The results underscore that defaults alone rarely increase donations unless paired with strong institutional enforcement.
+This paper studies collusion between firms that face behavioural and organizational constraints. I introduce a novel solution concept - pathwise ex post equilibrium (PXE) - for repeated games with imperfect public monitoring. In equilibrium, prescribed actions are required to be optimal for any on-path realization of the signals. The resulting equilibria are ex post incentive compatible, have no punishment on the path of play, and are robust to different choice rules such as regret minimization and worst-case payoff maximization. In a game with price setting firms and elastic demand, PXE allows price increases only when margins are sufficiently close to zero. As a result, the _rockets and feathers_ price cycles documented in retail gasoline markets are efficient within the set of PXE outcomes. Intuitively, they serve as an implicit transfer mechanism, allowing the firms to redistribute profits without explicit cash payments. Price cycles may therefore reflect a deliberate collusive outcome rather than random shocks or coordination failures.
 
 <br>
 
