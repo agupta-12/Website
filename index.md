@@ -58,6 +58,8 @@ This paper studies collusion between firms that face behavioural and organizatio
 
 **Incentives, Supervision, and Limits to Firm Size** <a href = "Files/Firm Size.pdf" target = "_blank" rel = "noopener noreferrer"> [PDF] </a>
 
+_Submitted_
+
 This paper studies whether incentive problems alone can limit the size of a firm. We develop a general model in which effort, supervision, and wages are endogenous. We establish a sufficient condition and a necessary condition for a firm to grow without bound. Our results show that incentive problems can limit firm size even without additional frictions such as costly communication or incomplete contracts. In particular, when the production function is not linear, the optimal size may be positive but finite. The proof of the necessary condition may be of independent interest for dynamic programming problems without discounting.
 
 <br>
